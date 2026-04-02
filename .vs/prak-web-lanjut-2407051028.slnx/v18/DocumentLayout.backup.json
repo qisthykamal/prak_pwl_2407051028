@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\user-management.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:resources\\views\\user-management.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Http\\Controllers\\UserManagementController.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app\\Http\\Controllers\\UserManagementController.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\app.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:resources\\views\\app.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\layouts||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:resources\\views\\layouts||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\routes\\web.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:routes\\web.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\create-user.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:resources\\views\\create-user.blade.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Models\\UserModel.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app\\Models\\UserModel.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\laragon\\www\\prak-web-lanjut-2407051028\\database\\migrations\\2014_10_12_000000_create_users_table.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\migrations\\2014_10_12_000000_create_users_table.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.blade.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\app.blade.php",
+              "RelativeDocumentMoniker": "resources\\views\\app.blade.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\app.blade.php",
+              "RelativeToolTip": "resources\\views\\app.blade.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T04:04:02.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "layouts",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\layouts",
+              "RelativeDocumentMoniker": "resources\\views\\layouts",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\layouts",
+              "RelativeToolTip": "resources\\views\\layouts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T04:01:18.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "create-user.blade.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\create-user.blade.php",
+              "RelativeDocumentMoniker": "resources\\views\\create-user.blade.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\create-user.blade.php",
+              "RelativeToolTip": "resources\\views\\create-user.blade.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T03:09:43.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "web.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\routes\\web.php",
+              "RelativeDocumentMoniker": "routes\\web.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\routes\\web.php",
+              "RelativeToolTip": "routes\\web.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T03:08:23.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserManagementController.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Http\\Controllers\\UserManagementController.php",
+              "RelativeDocumentMoniker": "app\\Http\\Controllers\\UserManagementController.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Http\\Controllers\\UserManagementController.php",
+              "RelativeToolTip": "app\\Http\\Controllers\\UserManagementController.php",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T03:05:26.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserModel.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Models\\UserModel.php",
+              "RelativeDocumentMoniker": "app\\Models\\UserModel.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\app\\Models\\UserModel.php",
+              "RelativeToolTip": "app\\Models\\UserModel.php",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T03:02:02.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "user-management.blade.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\user-management.blade.php",
+              "RelativeDocumentMoniker": "resources\\views\\user-management.blade.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\resources\\views\\user-management.blade.php",
+              "RelativeToolTip": "resources\\views\\user-management.blade.php",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T01:54:27.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "2014_10_12_000000_create_users_table.php",
+              "DocumentMoniker": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\database\\migrations\\2014_10_12_000000_create_users_table.php",
+              "RelativeDocumentMoniker": "database\\migrations\\2014_10_12_000000_create_users_table.php",
+              "ToolTip": "D:\\laragon\\www\\prak-web-lanjut-2407051028\\database\\migrations\\2014_10_12_000000_create_users_table.php",
+              "RelativeToolTip": "database\\migrations\\2014_10_12_000000_create_users_table.php",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T02:59:23.536Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
